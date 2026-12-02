@@ -1,0 +1,1195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞不一区一区三不_东莞视频创作社区_短视频拍摄与本地影像</title>
+<meta name="description" content="东莞不一区一区三不是专注东莞本地影像与短视频创作的视频品牌社区，提供拍摄地点档案、创作者访谈、器材评测、脚本模板与每周更新榜单，适合本地创作者与影像爱好者参考。">
+<meta name="keywords" content="东莞短视频拍摄,本地影像创作,拍摄地点档案,脚本模板,器材评测">
+<style>
+:root{
+  --bg:#0e1116;
+  --bg-soft:#151a22;
+  --panel:#1a2029;
+  --panel-2:#202836;
+  --line:#2a3342;
+  --text:#e8edf4;
+  --text-2:#a9b5c6;
+  --text-3:#7b8798;
+  --brand:#ff5a3c;
+  --brand-2:#ffb03a;
+  --accent:#3ad6b0;
+  --accent-2:#5a9cff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1360px;
+  --ann-h:38px;
+  --head-h:66px;
+  --sticky:calc(var(--ann-h) + var(--head-h));
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(255,90,60,.10), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(58,214,176,.08), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800;}
+p{margin:0;}
+ul,ol{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px;}
+section{scroll-margin-top:calc(var(--sticky) + 14px);}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;}
+
+/* ---------- 公告条 ---------- */
+.ann{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:linear-gradient(90deg,#ff5a3c,#ff8a3a 55%,#ffb03a);
+  color:#1a0f06;
+  font-size:13px;
+  font-weight:700;
+  display:flex;align-items:center;
+  overflow:hidden;
+}
+.ann .wrap{display:flex;align-items:center;gap:14px;width:100%;}
+.ann-tag{
+  flex:0 0 auto;
+  background:rgba(20,10,4,.85);
+  color:#ffd9a8;
+  padding:2px 9px;
+  border-radius:999px;
+  font-size:11.5px;
+  letter-spacing:.5px;
+}
+.ann-track{flex:1 1 auto;display:flex;gap:34px;white-space:nowrap;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);}
+.ann-track span{flex:0 0 auto;}
+.ann-link{flex:0 0 auto;color:#2a1206;text-decoration:underline;text-underline-offset:3px;}
+
+/* ---------- 页头 ---------- */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  height:var(--head-h);
+  background:rgba(14,17,22,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head .wrap{display:flex;align-items:center;gap:22px;height:100%;}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.brand svg{width:36px;height:36px;flex:0 0 auto;}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;}
+.brand-text b{font-size:15.5px;letter-spacing:.5px;}
+.brand-text small{font-size:10.5px;color:var(--text-3);letter-spacing:1.6px;}
+.nav{display:flex;gap:4px;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav a{
+  flex:0 0 auto;
+  padding:7px 12px;border-radius:999px;
+  font-size:13.5px;color:var(--text-2);
+  transition:.2s;
+}
+.nav a:hover{background:var(--panel-2);color:var(--text);}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 12px;
+}
+.search input{
+  width:150px;background:transparent;border:0;color:var(--text);
+  font-size:13px;outline:none;
+}
+.search input::placeholder{color:var(--text-3);}
+.search button{
+  border:0;background:var(--brand);color:#fff;
+  border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:700;
+}
+.btn-ghost{
+  border:1px solid var(--line);background:var(--panel);
+  color:var(--text-2);border-radius:999px;padding:7px 14px;font-size:13px;
+}
+.btn-ghost:hover{color:var(--text);border-color:#3b4759;}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,90,60,.06),transparent 70%);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:44px;
+  padding-top:56px;padding-bottom:56px;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;color:var(--accent);
+  border:1px solid rgba(58,214,176,.3);
+  background:rgba(58,214,176,.08);
+  padding:4px 12px;border-radius:999px;margin-bottom:18px;
+}
+.hero-badge i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:block;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{
+  font-size:clamp(30px,4vw,46px);
+  letter-spacing:-.5px;
+  margin-bottom:16px;
+  background:linear-gradient(100deg,#fff 30%,#ffb03a 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{color:var(--text-2);font-size:15px;max-width:540px;margin-bottom:24px;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px;}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(100deg,var(--brand),#ff8a3a);
+  color:#fff;font-weight:700;font-size:14px;
+  padding:11px 22px;border-radius:999px;border:0;
+  box-shadow:0 8px 22px rgba(255,90,60,.28);
+}
+.btn-primary:hover{filter:brightness(1.06);}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap;}
+.hero-stats div b{display:block;font-size:22px;color:var(--text);}
+.hero-stats div span{font-size:12.5px;color:var(--text-3);}
+.hero-visual{position:relative;}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 40px rgba(0,0,0,.45));}
+
+/* ---------- 整体三栏 ---------- */
+.layout{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr) 260px;
+  gap:26px;
+  padding:34px 0 60px;
+  align-items:start;
+}
+.side{position:sticky;top:calc(var(--sticky) + 16px);}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px;margin-bottom:16px;
+}
+.side-card h3{font-size:13px;color:var(--text-3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px;}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:8px 10px;border-radius:var(--radius-sm);
+  font-size:13.5px;color:var(--text-2);transition:.18s;
+}
+.chan-list a:hover{background:var(--panel-2);color:var(--text);}
+.chan-list a em{font-style:normal;font-size:11px;color:var(--text-3);}
+.chan-list a.on{background:linear-gradient(90deg,rgba(255,90,60,.16),transparent);color:var(--brand-2);font-weight:700;box-shadow:inset 2px 0 0 var(--brand);}
+.hot-list{counter-reset:h;}
+.hot-list li{
+  counter-increment:h;display:flex;gap:10px;
+  padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px;
+}
+.hot-list li:last-child{border-bottom:0;}
+.hot-list li::before{
+  content:counter(h);
+  flex:0 0 20px;height:20px;border-radius:6px;
+  background:var(--panel-2);color:var(--text-3);
+  font-size:11.5px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+  margin-top:2px;
+}
+.hot-list li:nth-child(1)::before{background:var(--brand);color:#fff;}
+.hot-list li:nth-child(2)::before{background:var(--brand-2);color:#22160a;}
+.hot-list li:nth-child(3)::before{background:var(--accent);color:#07231b;}
+.hot-list a:hover{color:var(--brand-2);}
+.hot-list small{display:block;color:var(--text-3);font-size:11.5px;line-height:1.5;}
+.upd-list li{padding:8px 0;font-size:13px;color:var(--text-2);border-bottom:1px dashed var(--line);}
+.upd-list li:last-child{border-bottom:0;}
+.upd-list b{color:var(--text);font-weight:600;}
+.upd-list time{display:block;font-size:11.5px;color:var(--text-3);}
+
+/* ---------- 主内容 ---------- */
+.main{min-width:0;}
+.block{margin-bottom:44px;}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px;flex-wrap:wrap;}
+.block-head h2{font-size:21px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px;}
+.block-head h2::before{content:"";width:5px;height:20px;border-radius:2px;background:linear-gradient(180deg,var(--brand),var(--brand-2));}
+.block-head p{font-size:13px;color:var(--text-3);}
+.more-link{font-size:12.5px;color:var(--text-3);}
+.more-link:hover{color:var(--brand-2);}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:24px 26px;
+  border-left:3px solid var(--brand);
+}
+.overview p{color:var(--text-2);font-size:14.5px;margin-bottom:12px;}
+.overview p:last-child{margin-bottom:0;}
+.overview strong{color:var(--brand-2);font-weight:700;}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;}
+.card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:.2s;min-width:0;
+}
+.card:hover{transform:translateY(-3px);border-color:#3a4a60;box-shadow:var(--shadow);}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.card:hover .card-thumb img{transform:scale(1.05);}
+.card-thumb .tag{
+  position:absolute;top:10px;left:10px;
+  background:rgba(14,17,22,.82);backdrop-filter:blur(4px);
+  color:var(--brand-2);font-size:11.5px;font-weight:700;
+  padding:3px 9px;border-radius:999px;
+}
+.card-thumb .heat{
+  position:absolute;bottom:10px;right:10px;
+  background:rgba(255,90,60,.9);color:#fff;
+  font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-body h3{font-size:15px;line-height:1.45;}
+.card-body p{font-size:12.8px;color:var(--text-2);line-height:1.65;flex:1;}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;}
+.card-tags span{
+  font-size:11px;color:var(--text-3);
+  background:var(--panel-2);padding:2px 8px;border-radius:999px;
+}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line);padding-top:9px;}
+
+/* 动态列表 */
+.feed{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;}
+.feed li{
+  display:flex;gap:11px;align-items:flex-start;
+  padding:11px 12px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius-sm);
+  font-size:13.5px;
+}
+.feed li:hover{border-color:#3a4a60;}
+.feed .dot{flex:0 0 7px;height:7px;border-radius:50%;background:var(--accent);margin-top:8px;}
+.feed b{display:block;font-weight:700;font-size:13.5px;margin-bottom:2px;}
+.feed span{color:var(--text-2);font-size:12.5px;line-height:1.6;}
+.feed time{flex:0 0 auto;font-size:11.5px;color:var(--text-3);margin-left:auto;}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;}
+.cat{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:14px 14px;
+  display:flex;flex-direction:column;gap:4px;transition:.18s;
+  text-align:left;
+}
+.cat:hover{background:var(--panel-2);border-color:var(--brand);}
+.cat b{font-size:14px;}
+.cat span{font-size:11.5px;color:var(--text-3);}
+.cat i{font-style:normal;font-size:11px;color:var(--brand-2);margin-top:2px;}
+
+/* 筛选栏 */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;}
+.filter-bar button{
+  border:1px solid var(--line);background:var(--panel);
+  color:var(--text-2);border-radius:999px;padding:6px 15px;font-size:13px;transition:.18s;
+}
+.filter-bar button.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.filter-bar button:hover:not(.on){color:var(--text);border-color:#3b4759;}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:28px 30px;
+}
+.article h3{font-size:17px;margin:24px 0 10px;color:var(--text);padding-left:12px;border-left:3px solid var(--brand-2);}
+.article h3:first-child{margin-top:0;}
+.article p{color:var(--text-2);font-size:14.5px;margin-bottom:12px;}
+.article ul{margin:0 0 14px 0;}
+.article ul li{
+  position:relative;padding-left:18px;color:var(--text-2);font-size:14px;margin-bottom:7px;
+}
+.article ul li::before{content:"";position:absolute;left:3px;top:11px;width:6px;height:6px;border-radius:2px;background:var(--brand);}
+.article ul li b{color:var(--text);}
+
+/* 消费路径 步骤 */
+.steps{counter-reset:s;display:grid;gap:12px;}
+.steps li{
+  counter-increment:s;
+  display:flex;gap:14px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:15px 17px;
+}
+.steps li::before{
+  content:counter(s,decimal-leading-zero);
+  flex:0 0 40px;height:40px;border-radius:10px;
+  background:linear-gradient(135deg,rgba(255,90,60,.18),rgba(255,176,58,.10));
+  border:1px solid rgba(255,90,60,.3);
+  color:var(--brand-2);font-weight:800;font-size:15px;
+  display:flex;align-items:center;justify-content:center;
+}
+.steps b{display:block;font-size:14.5px;margin-bottom:3px;}
+.steps span{font-size:13px;color:var(--text-2);line-height:1.7;}
+
+/* FAQ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);margin-bottom:9px;overflow:hidden;
+}
+.faq summary{
+  padding:14px 18px;font-size:14.5px;font-weight:600;cursor:pointer;
+  list-style:none;display:flex;justify-content:space-between;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:19px;line-height:1;font-weight:400;}
+.faq details[open] summary::after{content:"−";}
+.faq details[open] summary{border-bottom:1px solid var(--line);}
+.faq .ans{padding:13px 18px 16px;font-size:13.5px;color:var(--text-2);line-height:1.8;}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.comment{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);padding:13px 15px;
+}
+.comment-head{display:flex;align-items:center;gap:9px;margin-bottom:7px;}
+.avatar{
+  flex:0 0 26px;height:26px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11.5px;font-weight:800;color:#0e1116;
+}
+.comment-head b{font-size:13px;}
+.comment-head time{font-size:11px;color:var(--text-3);margin-left:auto;}
+.comment p{font-size:13px;color:var(--text-2);line-height:1.7;}
+.comment p em{font-style:normal;color:var(--brand-2);}
+
+/* 资讯 */
+.news{display:grid;gap:12px;}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:16px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-sm);overflow:hidden;transition:.18s;
+}
+.news-item:hover{border-color:#3a4a60;}
+.news-item img{width:120px;height:100%;object-fit:cover;min-height:88px;}
+.news-item .nbody{padding:12px 15px 12px 0;}
+.news-item h3{font-size:14.5px;margin-bottom:4px;}
+.news-item p{font-size:12.5px;color:var(--text-2);line-height:1.6;margin-bottom:5px;}
+.news-item time{font-size:11.5px;color:var(--text-3);}
+
+/* 相关推荐 标签 */
+.tagcloud{display:flex;flex-wrap:wrap;gap:9px;}
+.tagcloud a{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:7px 15px;font-size:13px;color:var(--text-2);
+  transition:.18s;
+}
+.tagcloud a:hover{background:var(--panel-2);border-color:var(--brand);color:var(--brand-2);}
+.tagcloud a em{font-style:normal;font-size:11px;color:var(--text-3);}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px;}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand),transparent);}
+.timeline li{position:relative;padding:0 0 18px 6px;}
+.timeline li::before{content:"";position:absolute;left:-22px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--brand);}
+.timeline b{display:block;font-size:14px;margin-bottom:2px;}
+.timeline time{font-size:11.5px;color:var(--brand-2);font-weight:700;display:block;margin-bottom:3px;}
+.timeline span{font-size:13px;color:var(--text-2);line-height:1.7;}
+
+/* 证言 */
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.quote{
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;position:relative;
+}
+.quote::before{content:"“";position:absolute;top:2px;right:16px;font-size:50px;color:rgba(255,176,58,.16);font-family:Georgia,serif;}
+.quote p{font-size:13.5px;color:var(--text-2);line-height:1.8;margin-bottom:12px;}
+.quote b{font-size:13px;color:var(--brand-2);}
+.quote small{display:block;font-size:11.5px;color:var(--text-3);}
+
+/* 无结果 */
+.no-result{display:none;padding:26px;text-align:center;color:var(--text-3);font-size:13.5px;border:1px dashed var(--line);border-radius:var(--radius);}
+.no-result.show{display:block;}
+
+/* ---------- 页尾 ---------- */
+.foot{border-top:1px solid var(--line);background:var(--bg-soft);padding:44px 0 26px;margin-top:20px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:32px;}
+.foot-brand p{font-size:13px;color:var(--text-3);margin-top:12px;line-height:1.8;max-width:300px;}
+.foot h4{font-size:13px;color:var(--text);margin-bottom:12px;letter-spacing:.5px;}
+.foot ul li{margin-bottom:8px;}
+.foot ul a{font-size:13px;color:var(--text-3);}
+.foot ul a:hover{color:var(--brand-2);}
+.foot-bottom{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--text-3);}
+.foot-bottom p{line-height:1.8;}
+
+@media(max-width:1024px){
+  .layout{grid-template-columns:1fr 280px;}
+  .side-left{grid-column:1/-1;position:static;}
+  .side-left .chan-list{display:flex;flex-wrap:wrap;gap:6px;}
+  .side-left .chan-list a{width:auto;padding:6px 12px;background:var(--panel);}
+  .side-left .side-card{margin-bottom:0;}
+  .hero .wrap{grid-template-columns:1fr;gap:30px;padding-top:40px;padding-bottom:40px;}
+  .hero-visual{max-width:520px;}
+  .cats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:740px){
+  .layout{grid-template-columns:1fr;gap:20px;}
+  .side{position:static;}
+  .side-right{order:3;}
+  .feed{grid-template-columns:1fr;}
+  .comments{grid-template-columns:1fr;}
+  .quotes{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:90px 1fr;}
+  .news-item img{width:90px;}
+  .head .wrap{gap:12px;}
+  .search{display:none;}
+  .brand-text small{display:none;}
+  .article{padding:20px 18px;}
+  .overview{padding:18px 18px;}
+  .hero-stats{gap:20px;}
+  .hero-stats div b{font-size:18px;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:22px;}
+  .block{margin-bottom:34px;}
+}
+@media(max-width:420px){
+  .cats{grid-template-columns:1fr;}
+  .search input{width:100px;}
+  .ann-track{gap:20px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="ann" role="region" aria-label="站点公告">
+  <div class="wrap">
+    <span class="ann-tag">本周更新</span>
+    <div class="ann-track">
+      <span>新增 12 条拍摄地点档案 · 松山湖与莞城老巷各 3 条</span>
+      <span>「东莞夜拍机位」第 4 期上线</span>
+      <span>脚本模板库新增 5 套竖屏口播稿</span>
+    </div>
+    <a class="ann-link" href="#updates">查看全部</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="东莞不一区一区三不 首页">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5a3c"/><stop offset="1" stop-color="#ffb03a"/>
+          </linearGradient>
+        </defs>
+        <rect x="3" y="10" width="42" height="28" rx="7" fill="url(#lg1)"/>
+        <rect x="8" y="15" width="20" height="18" rx="3" fill="#0e1116" opacity=".85"/>
+        <path d="M32 20l7-4v16l-7-4z" fill="#0e1116" opacity=".85"/>
+        <circle cx="38" cy="15" r="3" fill="#0e1116" opacity=".55"/>
+      </svg>
+      <span class="brand-text">
+        <b>东莞不一区一区三不</b>
+        <small>DONGGUAN VIDEO COLLECTIVE</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#updates">最新更新</a>
+      <a href="#cats">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">体验路径</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="head-tools">
+      <form class="search" role="search" id="searchForm">
+        <label for="q" style="position:absolute;left:-9999px">站内检索</label>
+        <input id="q" type="search" placeholder="搜地点 / 脚本 / 器材" autocomplete="off">
+        <button type="submit">检索</button>
+      </form>
+      <a class="btn-ghost" href="#cats">投稿通道</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<div id="top"></div>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="hero-badge"><i></i>东莞本地影像创作者社区 · 2026 冬季档</span>
+      <h1>东莞不一区一区三不</h1>
+      <p class="hero-desc">一个把镜头对准东莞的影像创作社区：记录松山湖、莞城、虎门、厚街的真实拍摄机位，拆解竖屏短片的脚本与剪辑，也把本地创作者的经验整理成可直接复用的档案。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#picks">进入精选条目 →</a>
+        <a class="btn-ghost" href="#guide">第一次来先看这里</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,284</b><span>拍摄地点档案</span></div>
+        <div><b>316</b><span>脚本模板</span></div>
+        <div><b>47</b><span>器材实测报告</span></div>
+        <div><b>9,600+</b><span>社区创作者</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 520 400" role="img" aria-label="东莞城市影像取景示意构图">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b2330"/><stop offset="1" stop-color="#0e1116"/>
+          </linearGradient>
+          <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ff5a3c"/><stop offset="1" stop-color="#ffb03a"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="520" height="400" rx="18" fill="url(#sky)"/>
+        <circle cx="390" cy="110" r="52" fill="url(#sun)" opacity=".9"/>
+        <circle cx="390" cy="110" r="78" fill="none" stroke="#ffb03a" stroke-opacity=".25" stroke-width="1.5"/>
+        <g fill="#232c3a">
+          <rect x="40" y="210" width="52" height="130" rx="3"/>
+          <rect x="100" y="170" width="44" height="170" rx="3"/>
+          <rect x="152" y="230" width="60" height="110" rx="3"/>
+          <rect x="220" y="140" width="38" height="200" rx="3"/>
+          <rect x="266" y="195" width="48" height="145" rx="3"/>
+          <rect x="322" y="240" width="66" height="100" rx="3"/>
+          <rect x="396" y="185" width="40" height="155" rx="3"/>
+          <rect x="444" y="225" width="52" height="115" rx="3"/>
+        </g>
+        <g fill="#ffb03a" opacity=".55">
+          <rect x="46" y="220" width="8" height="8"/><rect x="62" y="240" width="8" height="8"/>
+          <rect x="108" y="184" width="8" height="8"/><rect x="124" y="206" width="8" height="8"/>
+          <rect x="160" y="244" width="8" height="8"/><rect x="180" y="266" width="8" height="8"/>
+          <rect x="228" y="156" width="8" height="8"/><rect x="244" y="180" width="8" height="8"/>
+          <rect x="274" y="210" width="8" height="8"/><rect x="294" y="234" width="8" height="8"/>
+          <rect x="332" y="254" width="8" height="8"/><rect x="352" y="276" width="8" height="8"/>
+          <rect x="404" y="200" width="8" height="8"/><rect x="420" y="224" width="8" height="8"/>
+        </g>
+        <rect x="0" y="340" width="520" height="60" fill="#0b0e13"/>
+        <path d="M0 340 Q130 320 260 340 T520 336 V400 H0Z" fill="#111722"/>
+        <g stroke="#3ad6b0" stroke-width="2" fill="none" opacity=".8">
+          <path d="M120 292 L120 268 L150 268"/>
+          <path d="M400 292 L400 268 L370 268"/>
+        </g>
+        <circle cx="120" cy="292" r="4" fill="#3ad6b0"/>
+        <circle cx="400" cy="292" r="4" fill="#3ad6b0"/>
+        <text x="260" y="380" text-anchor="middle" fill="#7b8798" font-size="12" letter-spacing="4">DONGGUAN · FRAME 001</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主体 -->
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side side-left" aria-label="频道索引">
+      <div class="side-card">
+        <h3>频道索引</h3>
+        <div class="chan-list">
+          <a href="#picks" class="on">拍摄地点 <em>1,284</em></a>
+          <a href="#picks">竖屏短片 <em>842</em></a>
+          <a href="#picks">城市纪录 <em>369</em></a>
+          <a href="#picks">脚本模板 <em>316</em></a>
+          <a href="#picks">器材实测 <em>47</em></a>
+          <a href="#picks">夜景灯光 <em>128</em></a>
+          <a href="#picks">人物访谈 <em>96</em></a>
+          <a href="#picks">剪辑调色 <em>211</em></a>
+          <a href="#picks">航拍许可 <em>34</em></a>
+          <a href="#picks">新手入门 <em>72</em></a>
+        </div>
+      </div>
+      <div class="side-card">
+        <h3>主题标签</h3>
+        <div class="card-tags">
+          <span>松山湖机位</span><span>莞城老巷</span><span>虎门大桥</span>
+          <span>厚街夜市</span><span>竖屏口播</span><span>夜景噪点</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>东莞影像创作领域概览</h2>
+          <p>这片内容土壤里，能拍什么、怎么拍、拍完去哪发</p>
+        </div>
+        <div class="overview">
+          <p>东莞不一区一区三不所覆盖的，是围绕这座城市展开的影像创作实践。它大致分成几个方向：一是<strong>地点档案</strong>，把松山湖的环湖绿道、莞城振华路的骑楼、虎门大桥的观景平台、厚街的夜市街巷逐条记录，标注光线方向、最佳时段、人流量和是否方便架三脚架；二是<strong>竖屏短片</strong>，主要是 60 秒以内的口播、探店、剧情和城市漫游，讲的是三秒抓人、十五秒立住一个信息点的节奏问题；三是<strong>城市纪录</strong>，用较长的篇幅记录产业带的工厂、老村落的祠堂、正在改建的街区。</p>
+          <p>与之配套的还有<strong>脚本模板</strong>与<strong>器材实测</strong>。前者把常见的开场钩子、转场句、结尾引导做成可改写的骨架，后者则针对东莞常见的高湿、多雨、夜间街灯偏暖的环境，测试手机与微单在真实场景下的表现。至于<strong>航拍许可</strong>与<strong>人物访谈</strong>，则属于门槛更高、但社区里持续有人在做的那部分内容。</p>
+          <p>当下值得关注的具体变化有三件：松山湖片区新增了多处可供拍摄的滨水栈道；莞城老街的立面改造完成了一期，骑楼光影的成像效果明显不同；社区里关于「竖屏口播稿怎么写前三秒」的讨论，已经从经验分享变成了可复用的模板库。这些内容都不需要事先报名，按频道进入即可取用。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选推荐 -->
+      <section class="block" id="picks">
+        <div class="block-head">
+          <h2>精选条目推荐</h2>
+          <a class="more-link" href="#updates">按更新时间浏览 →</a>
+        </div>
+        <div class="filter-bar" id="filterBar" role="group" aria-label="按类型筛选条目">
+          <button type="button" class="on" data-f="all">全部</button>
+          <button type="button" data-f="地点">拍摄地点</button>
+          <button type="button" data-f="脚本">脚本模板</button>
+          <button type="button" data-f="器材">器材实测</button>
+          <button type="button" data-f="纪录">城市纪录</button>
+        </div>
+        <div class="cards" id="pickGrid">
+
+          <article class="card" data-type="地点">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-songshanhu01/400/300" width="400" height="300" loading="lazy" alt="松山湖环湖栈道清晨取景地">
+              <span class="tag">拍摄地点</span><span class="heat">热度 9.4</span>
+            </div>
+            <div class="card-body">
+              <h3>松山湖环湖栈道 3 号机位</h3>
+              <p>面向东南，日出后四十分钟有低角度侧逆光，湖面反光可控。栈道宽度足够放小型滑轨，周末上午九点后人流明显上升。</p>
+              <div class="card-tags"><span>日出侧逆光</span><span>可架滑轨</span><span>免费开放</span></div>
+              <div class="card-meta"><span>更新 11-26</span><span>收藏 612</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="地点">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-guancheng02/400/300" width="400" height="300" loading="lazy" alt="莞城振华路骑楼老街拍摄机位">
+              <span class="tag">拍摄地点</span><span class="heat">热度 9.1</span>
+            </div>
+            <div class="card-body">
+              <h3>莞城振华路骑楼长廊</h3>
+              <p>一期立面改造后，下午四点至五点半的斜光会在廊柱间形成节奏感极强的明暗条带，适合拍人物行走的空镜与慢门。</p>
+              <div class="card-tags"><span>骑楼光影</span><span>人文街拍</span><span>需避让行人</span></div>
+              <div class="card-meta"><span>更新 11-24</span><span>收藏 548</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="地点">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-humen03/400/300" width="400" height="300" loading="lazy" alt="虎门大桥观景平台夜景取景">
+              <span class="tag">拍摄地点</span><span class="heat">热度 8.8</span>
+            </div>
+            <div class="card-body">
+              <h3>虎门大桥北侧观景平台</h3>
+              <p>夜间桥体亮灯后是东莞少有的长焦压缩场景，建议 70mm 以上。平台风大，三脚架需配重，雨后地面反光可作前景。</p>
+              <div class="card-tags"><span>夜景长焦</span><span>桥体灯光</span><span>注意防风</span></div>
+              <div class="card-meta"><span>更新 11-21</span><span>收藏 493</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="脚本">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-script04/400/300" width="400" height="300" loading="lazy" alt="竖屏口播前三秒钩子脚本模板封面">
+              <span class="tag">脚本模板</span><span class="heat">下载 3.2k</span>
+            </div>
+            <div class="card-body">
+              <h3>竖屏口播「前三秒钩子」七式</h3>
+              <p>把反常识陈述、价格冲突、地域点名、结果前置等七种开场拆成可套用的句式，每式附一个东莞本地案例改写示范。</p>
+              <div class="card-tags"><span>口播稿</span><span>开场设计</span><span>可改写</span></div>
+              <div class="card-meta"><span>更新 11-27</span><span>下载 3204</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="脚本">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-script05/400/300" width="400" height="300" loading="lazy" alt="探店短片分镜脚本模板封面">
+              <span class="tag">脚本模板</span><span class="heat">下载 2.7k</span>
+            </div>
+            <div class="card-body">
+              <h3>60 秒探店短片分镜表</h3>
+              <p>按「门头—招牌菜—入口反应—价格—复购理由」五段拆分，标注每段建议时长与景别，适合厚街、南城的小店拍摄。</p>
+              <div class="card-tags"><span>探店分镜</span><span>五段结构</span><span>竖屏 9:16</span></div>
+              <div class="card-meta"><span>更新 11-22</span><span>下载 2718</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="器材">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-gear06/400/300" width="400" height="300" loading="lazy" alt="手机夜景模式在东莞街灯下的实测样张">
+              <span class="tag">器材实测</span><span class="heat">评分 8.6</span>
+            </div>
+            <div class="card-body">
+              <h3>手机夜景模式在暖色街灯下的表现</h3>
+              <p>针对东莞老城区常见的 2700K 左右街灯，实测三款机型的白平衡漂移与噪点。结论是手动锁定色温比自动更稳。</p>
+              <div class="card-tags"><span>夜景噪点</span><span>白平衡</span><span>手机拍摄</span></div>
+              <div class="card-meta"><span>更新 11-19</span><span>收藏 402</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="器材">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-gear07/400/300" width="400" height="300" loading="lazy" alt="高湿环境下镜头防雾实测记录">
+              <span class="tag">器材实测</span><span class="heat">评分 8.2</span>
+            </div>
+            <div class="card-body">
+              <h3>回南天镜头起雾的三种应对</h3>
+              <p>东莞春季湿度常在 90% 以上，镜头从空调房到室外会迅速起雾。实测防雾片、提前置放与密封袋回温的实际耗时差异。</p>
+              <div class="card-tags"><span>高湿防护</span><span>起雾处理</span><span>实测对比</span></div>
+              <div class="card-meta"><span>更新 11-16</span><span>收藏 337</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="纪录">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-doc08/400/300" width="400" height="300" loading="lazy" alt="厚街制鞋工厂车间纪录短片截图">
+              <span class="tag">城市纪录</span><span class="heat">热度 8.9</span>
+            </div>
+            <div class="card-body">
+              <h3>《针脚之间》厚街制鞋车间纪录</h3>
+              <p>18 分钟短片，跟拍一条制鞋产线上的三位工人，用缝纫机的节奏做剪辑点。附导演关于工厂内拍摄许可的说明。</p>
+              <div class="card-tags"><span>产业纪录</span><span>工厂拍摄</span><span>剪辑节奏</span></div>
+              <div class="card-meta"><span>更新 11-18</span><span>收藏 466</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="纪录">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-doc09/400/300" width="400" height="300" loading="lazy" alt="老村落祠堂纪录短片截图">
+              <span class="tag">城市纪录</span><span class="heat">热度 8.3</span>
+            </div>
+            <div class="card-body">
+              <h3>《祠堂里的夏天》村落纪录</h3>
+              <p>记录一条正在改造的老村，镜头集中在祠堂的午后与傍晚。全片自然光拍摄，附低照度下的曝光补偿参数。</p>
+              <div class="card-tags"><span>村落影像</span><span>自然光</span><span>低照度</span></div>
+              <div class="card-meta"><span>更新 11-14</span><span>收藏 318</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="地点">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-houjie10/400/300" width="400" height="300" loading="lazy" alt="厚街夜市街巷夜间拍摄机位">
+              <span class="tag">拍摄地点</span><span class="heat">热度 8.5</span>
+            </div>
+            <div class="card-body">
+              <h3>厚街康乐南路夜市街巷</h3>
+              <p>摊位灯串是天然补光，建议用 35mm 贴脸跟拍。晚七点半到九点为高峰，油烟对镜头有影响，需备擦镜布。</p>
+              <div class="card-tags"><span>夜市跟拍</span><span>灯串补光</span><span>35mm</span></div>
+              <div class="card-meta"><span>更新 11-12</span><span>收藏 289</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="脚本">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dg-script11/400/300" width="400" height="300" loading="lazy" alt="城市漫游短片转场脚本模板">
+              <span class="tag">脚本模板</span><span class="heat">下载 2.1k</span>
+            </div>
+            <div class="card-body">
+              <h3>城市漫游「一镜转场」转场表</h3>
+              <p>把遮挡转场、方向匹配、同色块衔接三种手法整理成对照表，每格标注所需镜头运动与拍摄时的注意事项。</p>
+              <div class="card-tags"><span>转场技巧</span><span>镜头运动</span><span>对照表</span></div>
+              <div class="card-meta"><span>更新 11-09</span><span>下载 2114</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有匹配的条目，换个类型或试试「松山湖」「口播」「夜景」等关键词。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新更新与社区动态</h2>
+          <p>近一周的条目上线、模板发布与直播安排</p>
+        </div>
+        <ul class="feed">
+          <li><span class="dot"></span><div><b>松山湖滨水栈道新增 3 条机位档案</b><span>含日出与日落两个时段的光线示意图</span></div><time>11-27</time></li>
+          <li><span class="dot"></span><div><b>《针脚之间》导演剪辑版上线</b><span>比公映版多 4 分钟产线空镜</span></div><time>11-27</time></li>
+          <li><span class="dot"></span><div><b>口播模板库更新「价格冲突」开场</b><span>附两个本地探店改写案例</span></div><time>11-26</time></li>
+          <li><span class="dot"></span><div><b>「东莞夜拍机位」第 4 期今晚 20:00 直播</b><span>主题为桥体灯光的长焦压缩</span></div><time>11-26</time></li>
+          <li><span class="dot"></span><div><b>莞城骑楼长廊机位补充避让说明</b><span>周末下午人流集中，建议错峰</span></div><time>11-25</time></li>
+          <li><span class="dot"></span><div><b>手机夜景白平衡实测报告开放下载</b><span>含三款机型原始样张</span></div><time>11-24</time></li>
+          <li><span class="dot"></span><div><b>航拍许可指引更新至第三版</b><span>补充了松山湖片区的申报流程</span></div><time>11-23</time></li>
+          <li><span class="dot"></span><div><b>厚街夜市跟拍安全提示上线</b><span>涉及摊位沟通与设备防护</span></div><time>11-22</time></li>
+          <li><span class="dot"></span><div><b>新一期人物访谈：制鞋厂老师傅的三十年</b><span>含完整采访提纲</span></div><time>11-21</time></li>
+          <li><span class="dot"></span><div><b>剪辑调色区新增「岭南湿气」预设</b><span>针对阴天与雨后色偏调整</span></div><time>11-20</time></li>
+          <li><span class="dot"></span><div><b>新手入门路径页完成改版</b><span>按四条拍摄方向重新组织条目</span></div><time>11-19</time></li>
+          <li><span class="dot"></span><div><b>社区本周新增 9,600 名创作者关注</b><span>竖屏短片类占比最高</span></div><time>11-18</time></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2>按垂类进入</h2>
+          <p>八类内容方向，各有独立的条目与筛选</p>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#picks"><b>拍摄地点</b><span>机位坐标、光线时段、通行情况</span><i>1,284 条 →</i></a>
+          <a class="cat" href="#picks"><b>竖屏短片</b><span>口播、探店、剧情、漫游</span><i>842 条 →</i></a>
+          <a class="cat" href="#picks"><b>城市纪录</b><span>产业带、老村落、改造街区</span><i>369 条 →</i></a>
+          <a class="cat" href="#picks"><b>脚本模板</b><span>开场钩子、分镜表、转场表</span><i>316 套 →</i></a>
+          <a class="cat" href="#picks"><b>器材实测</b><span>高湿、夜景、防抖、收音</span><i>47 份 →</i></a>
+          <a class="cat" href="#picks"><b>夜景灯光</b><span>街灯色温、补光方案、噪点控制</span><i>128 条 →</i></a>
+          <a class="cat" href="#picks"><b>人物访谈</b><span>创作者、手艺人、产线工人</span><i>96 篇 →</i></a>
+          <a class="cat" href="#picks"><b>剪辑调色</b><span>节奏、预设、阴天色彩处理</span><i>211 条 →</i></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>深度解析：三种东莞影像的拍法差异</h2>
+          <p>同样是拍这座城市，类型不同，判断标准完全不同</p>
+        </div>
+        <div class="article">
+          <h3>城市漫游与探店短片的根本分歧</h3>
+          <p>两者都用竖屏、都在户外、都靠一两分钟讲完，但目标相反。城市漫游的重点是「空间感」，观众要看的是一个地方长什么样、走起来什么节奏，所以镜头可以慢、可以空、可以让环境音占主导；探店短片的重心是「决策信息」，观众想知道好不好吃、多少钱、值不值得去，节奏必须快，信息点要前置。</p>
+          <p>具体到操作上，漫游类可以接受前五秒只有脚步声和街景，探店类前五秒必须出现招牌菜或价格。这条差异决定了两类内容在东莞的拍摄时段选择也不同：漫游最好在清晨或傍晚，光线有层次；探店则要跟着营业高峰走，人多反而显得热闹。</p>
+
+          <h3>产业纪录片的三个判断维度</h3>
+          <p>东莞的产业带是影像富矿，但拍工厂比拍街景难得多。判断一条产业纪录是否成立，通常看三点：</p>
+          <ul>
+            <li><b>许可是否清晰</b>——厂区拍摄需要事先沟通，涉及产线安全与商业信息的边界要提前说清。</li>
+            <li><b>是否有具体的人</b>——只拍机器与流程会变成宣传片，落到某一位工人身上才有观看价值。</li>
+            <li><b>声音是否成立</b>——缝纫机、冲压机、注塑机的节奏本身就是叙事材料，现场收音比后期配乐更重要。</li>
+          </ul>
+          <p>社区里《针脚之间》之所以被反复讨论，正是因为它把剪辑点交给了缝纫机的节奏，而不是靠解说词推动。</p>
+
+          <h3>夜景拍摄在东莞的特殊性</h3>
+          <p>东莞的夜间光源混杂：老城区街灯偏暖，新建商业区偏冷，桥体与高架又有独立的彩色照明。这种混杂对自动白平衡是灾难，对创作却是机会。比较稳妥的做法是手动锁定色温，让暖区保持暖、冷区保持冷，而不是强行统一。</p>
+          <p>另一个常被忽略的点是湿度。夜间地面返潮会让反光变得不可控，但恰到好处的湿润地面恰好是最便宜的前景。判断标准很简单：能映出轮廓但不至于糊成一片，就是可用的状态。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验路径 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>观看与上手路径</h2>
+          <p>第一次接触这类内容，按这个顺序投入时间最省</p>
+        </div>
+        <ol class="steps">
+          <li><div><b>先定方向，再挑条目</b><span>如果你只想拍一条能发出去的短片，从「竖屏短片」里的口播模板开始；如果你对城市本身有兴趣，直接进「城市纪录」。方向错了，看再多机位档案也用不上。</span></div></li>
+          <li><div><b>用地点档案验证可行性</b><span>选好方向后，先看两三条同区域的机位档案，重点读光线时段与通行情况两栏。这两栏决定你能不能真的拍到，其余都是次要的。</span></div></li>
+          <li><div><b>判断一个条目值不值得投入</b><span>看它有没有给出具体的失败经验。只讲成功的条目参考价值有限，写明「几点后人流变多」「雨后地面反光不可控」这类限制的，才是能直接用的。</span></div></li>
+          <li><div><b>同类条目横向比较</b><span>同样是夜市，厚街与南城的灯串密度、摊位间距、行人速度都不同。比较时只看三项：光够不够、路宽不宽、人让不让拍。</span></div></li>
+          <li><div><b>最后再碰器材与调色</b><span>器材实测和调色预设属于优化环节，放在你已经拍出第一条成片之后再看，理解会快得多，也不容易被参数带偏。</span></div></li>
+        </ol>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block faq" id="faq">
+        <div class="block-head">
+          <h2>常见问答</h2>
+          <p>围绕拍摄地点、脚本与器材的真实疑问</p>
+        </div>
+        <details>
+          <summary>拍摄地点档案一般多久更新一次？</summary>
+          <div class="ans">机位档案按季度复核，主要更新光线时段和通行情况两栏，因为施工、改造和人流变化最影响这两项。单条档案如有重大变化会单独标注更新日期，比如莞城骑楼长廊在立面改造完成后就做过一次整体修订。</div>
+        </details>
+        <details>
+          <summary>城市漫游和探店短片，第一次拍应该选哪个？</summary>
+          <div class="ans">建议先拍探店。它的结构固定，五段式分镜表照着走就能出片，反馈也快。城市漫游看似自由，实际对镜头运动和节奏控制要求更高，容易拍成一堆没有重点的空镜。</div>
+        </details>
+        <details>
+          <summary>东莞夜景拍摄，手机和微单差别大吗？</summary>
+          <div class="ans">在街灯密集的老城区差别不大，手机的手持夜景算法甚至更省事；但在虎门大桥这类需要长焦压缩的场景，微单的优势明显。关键差异不在画质，而在你能不能手动锁定色温与曝光。</div>
+        </details>
+        <details>
+          <summary>竖屏口播的前三秒，到底该说什么？</summary>
+          <div class="ans">模板库里归纳了七种开场，最稳的是「结果前置」和「地域点名」两类。前者先说结论再解释，后者用具体地名建立代入感。避免的是自我介绍式开场，观众没有耐心等你说完。</div>
+        </details>
+        <details>
+          <summary>在工厂或产线里拍摄需要注意什么？</summary>
+          <div class="ans">三件事：提前取得书面许可、明确哪些商业信息不能入镜、遵守产线的安全规定。设备方面建议少带、轻装，产线空间通常狭窄，大机器反而碍事。</div>
+        </details>
+        <details>
+          <summary>回南天拍摄，镜头起雾怎么处理最快？</summary>
+          <div class="ans">实测下来最快的是密封袋回温：出门前把设备装进密封袋，到室外后等袋内温度接近环境再取出，通常十五到二十分钟。防雾片对长时间户外有效，但对临时进出空调房的场景帮助有限。</div>
+        </details>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>社区评论</h2>
+          <p>来自创作者的真实反馈，含中性评价</p>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">阿</span><b>阿棠拍东莞</b><time>11-27</time></div><p>松山湖 3 号机位那条写得很实在，<em>九点后人流上升</em>这句救了我一次，改到七点半去果然清净。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3ad6b0">老</span><b>老陈的镜头</b><time>11-27</time></div><p>《针脚之间》看了两遍，缝纫机做剪辑点这个处理确实聪明，不过后半段节奏稍微拖了一点。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5a9cff">小</span><b>小满在莞城</b><time>11-26</time></div><p>骑楼长廊的光影条带是真的好拍，就是周末人太多，建议档案里把避让说明再写细一点。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a3c">夜</span><b>夜拍老李</b><time>11-26</time></div><p>桥体灯光那个长焦压缩我试过，风大到三脚架一直抖，后来挂了个背包才稳住。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">口</span><b>口播练习生</b><time>11-25</time></div><p>七式开场模板我用的是价格冲突那式，播放量比之前翻了大概三倍，但评论区争议也多。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3ad6b0">厚</span><b>厚街小周</b><time>11-25</time></div><p>康乐南路夜市油烟是真的伤镜头，擦镜布必须带，别问我怎么知道的。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5a9cff">南</span><b>南城阿彬</b><time>11-24</time></div><p>手机夜景白平衡那篇结论靠谱，手动锁色温之后画面稳多了，自动模式确实会来回跳。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a3c">剪</span><b>剪辑师阿May</b><time>11-24</time></div><p>岭南湿气那个预设挺好用，阴天素材套上去没那么灰了，就是饱和度要再压一点。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">航</span><b>航拍小林</b><time>11-23</time></div><p>松山湖片区的申报流程写得比以前清楚，但材料清单还能再细化一档。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3ad6b0">新</span><b>新手小鹿</b><time>11-22</time></div><p>刚入坑，按体验路径里说的先拍探店，第一条成片勉强能看，至少没有一堆废空镜。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#5a9cff">纪</span><b>纪录片阿海</b><time>11-21</time></div><p>《祠堂里的夏天》自然光拍得很克制，低照度补偿参数那段对我帮助很大。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ff5a3c">漫</span><b>漫游阿峰</b><time>11-20</time></div><p>一镜转场对照表实用，不过遮挡转场在人多的地方很难执行，得挑时间。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#ffb03a">器</span><b>器材党老麦</b><time>11-19</time></div><p>回南天那篇实测数据挺细，密封袋回温十五分钟这个结论我这边基本一致。</p></div>
+          <div class="comment"><div class="comment-head"><span class="avatar" style="background:#3ad6b0">莞</span><b>莞城阿雯</b><time>11-18</time></div><p>希望能多出一些南城和万江的机位，现在档案还是集中在松山湖和莞城。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <p>近期与本地影像创作直接相关的动态</p>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dg-news01/600/400" width="600" height="400" loading="lazy" alt="松山湖滨水栈道新增拍摄区域的现场照片">
+            <div class="nbody">
+              <h3>松山湖滨水栈道二期开放，新增三处可拍摄区段</h3>
+              <p>二期栈道贯通后，环湖西侧多出约两公里的连续拍摄面，日出方向视野更开阔。</p>
+              <time>2026-11-27</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dg-news02/600/400" width="600" height="400" loading="lazy" alt="莞城老街立面改造完成后的骑楼街景">
+            <div class="nbody">
+              <h3>莞城振华路立面改造一期完工，骑楼光影效果变化明显</h3>
+              <p>廊柱间距与涂层反光率调整后，下午时段的明暗条带更清晰，已有创作者更新机位档案。</p>
+              <time>2026-11-24</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dg-news03/600/400" width="600" height="400" loading="lazy" alt="竖屏口播模板库界面截图">
+            <div class="nbody">
+              <h3>竖屏口播模板库新增「结果前置」与「价格冲突」两式</h3>
+              <p>两式均附东莞本地探店案例改写，模板下载量在三天内进入周榜前三。</p>
+              <time>2026-11-22</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dg-news04/600/400" width="600" height="400" loading="lazy" alt="东莞产业纪录片放映活动现场">
+            <div class="nbody">
+              <h3>本地产业纪录片专场放映公布片单，四部工厂题材入选</h3>
+              <p>片单包括制鞋、家具、电子三个产业方向，映后将安排导演与拍摄对象对谈。</p>
+              <time>2026-11-20</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dg-news05/600/400" width="600" height="400" loading="lazy" alt="无人机航拍申报流程说明页面">
+            <div class="nbody">
+              <h3>航拍申报指引更新第三版，补充松山湖片区材料清单</h3>
+              <p>新版明确了拍摄用途说明的填写要求，并给出常见退回原因的三类示例。</p>
+              <time>2026-11-18</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dg-news06/600/400" width="600" height="400" loading="lazy" alt="社区夜拍主题讨论帖截图">
+            <div class="nbody">
+              <h3>社区讨论焦点转向夜拍色温，手动锁定成主流做法</h3>
+              <p>近两周关于自动白平衡漂移的讨论帖明显增多，多数回复建议在混杂光源下锁定色温。</p>
+              <time>2026-11-16</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2>延伸方向与相关条目</h2>
+          <p>从当前条目继续往下的取用路径</p>
+        </div>
+        <div class="tagcloud">
+          <a href="#picks">松山湖日出机位 <em>地点</em></a>
+          <a href="#picks">莞城骑楼慢门 <em>地点</em></a>
+          <a href="#picks">虎门大桥长焦夜景 <em>地点</em></a>
+          <a href="#picks">厚街夜市跟拍安全 <em>经验</em></a>
+          <a href="#picks">口播稿前三秒写法 <em>脚本</em></a>
+          <a href="#picks">探店五段式分镜 <em>脚本</em></a>
+          <a href="#picks">回南天器材防护 <em>器材</em></a>
+          <a href="#picks">阴天素材调色预设 <em>调色</em></a>
+        </div>
+      </section>
+
+      <!-- 11 时间线 -->
+      <section class="block" id="timeline">
+        <div class="block-head">
+          <h2>东莞影像条目时间线</h2>
+          <p>十一月以来的关键节点</p>
+        </div>
+        <ul class="timeline">
+          <li><time>11 月 27 日</time><b>松山湖二期栈道开放</b><span>环湖西侧新增约两公里连续拍摄面，三处机位档案同步上线。</span></li>
+          <li><time>11 月 24 日</time><b>莞城骑楼长廊档案修订</b><span>立面改造一期完工后重新标注光线时段与避让建议。</span></li>
+          <li><time>11 月 22 日</time><b>口播模板库扩充至七式</b><span>新增结果前置、价格冲突两式，附本地改写案例。</span></li>
+          <li><time>11 月 19 日</time><b>手机夜景实测报告发布</b><span>三款机型在高湿与暖色街灯环境下的白平衡与噪点对比。</span></li>
+          <li><time>11 月 16 日</time><b>高湿防护专题上线</b><span>回南天镜头起雾的三种应对方案及实测耗时。</span></li>
+          <li><time>11 月 12 日</time><b>厚街夜市跟拍指引发布</b><span>涉及摊位沟通、油烟防护与设备携带建议。</span></li>
+        </ul>
+      </section>
+
+      <!-- 12 创作者证言 -->
+      <section class="block" id="voices">
+        <div class="block-head">
+          <h2>创作者证言</h2>
+          <p>他们怎么用这些条目</p>
+        </div>
+        <div class="quotes">
+          <div class="quote">
+            <p>机位档案里最有用的是「限制」那一栏。写着哪里不方便、几点会被人流打断，比写着哪里好看实在得多。</p>
+            <b>阿棠拍东莞</b><small>竖屏短片创作者 · 作品 62 条</small>
+          </div>
+          <div class="quote">
+            <p>产业纪录的拍摄许可说明帮我省了很多沟通成本，第一次进厂就知道哪些能拍、哪些要避开。</p>
+            <b>纪录片阿海</b><small>城市纪录方向 · 作品 9 部</small>
+          </div>
+          <div class="quote">
+            <p>我不太看器材参数，但高湿防护那几篇是真的解决了我每年春天的麻烦，方法都很具体。</p>
+            <b>莞城阿雯</b><small>街拍与人文 · 作品 140 条</small>
+          </div>
+          <div class="quote">
+            <p>口播模板不是拿来照抄的，是拿来对照自己哪里写得不清楚的。前三秒那七式我改写过一遍，收获最大。</p>
+            <b>口播练习生</b><small>知识口播 · 周更 3 条</small>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="side side-right" aria-label="热榜与更新流">
+      <div class="side-card">
+        <h3>本周热榜</h3>
+        <ol class="hot-list">
+          <li><div><a href="#picks">松山湖环湖栈道 3 号机位</a><small>日出侧逆光 · 收藏 612</small></div></li>
+          <li><div><a href="#picks">竖屏口播「前三秒钩子」七式</a><small>脚本模板 · 下载 3204</small></div></li>
+          <li><div><a href="#picks">莞城振华路骑楼长廊</a><small>骑楼光影 · 收藏 548</small></div></li>
+          <li><div><a href="#picks">《针脚之间》厚街制鞋车间纪录</a><small>城市纪录 · 热度 8.9</small></div></li>
+          <li><div><a href="#picks">虎门大桥北侧观景平台</a><small>夜景长焦 · 收藏 493</small></div></li>
+          <li><div><a href="#picks">60 秒探店短片分镜表</a><small>脚本模板 · 下载 2718</small></div></li>
+          <li><div><a href="#picks">手机夜景模式暖色街灯实测</a><small>器材实测 · 评分 8.6</small></div></li>
+        </ol>
+      </div>
+      <div class="side-card">
+        <h3>更新流</h3>
+        <ul class="upd-list">
+          <li><b>松山湖二期机位档案</b><time>11-27 已上线</time></li>
+          <li><b>口播模板库第七式</b><time>11-26 已发布</time></li>
+          <li><b>夜拍机位第 4 期直播</b><time>11-26 20:00</time></li>
+          <li><b>手机夜景实测报告</b><time>11-24 开放下载</time></li>
+          <li><b>航拍申报指引第三版</b><time>11-23 已更新</time></li>
+          <li><b>岭南湿气调色预设</b><time>11-20 新增</time></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h3>快速检索词</h3>
+        <div class="card-tags">
+          <span>松山湖日出</span><span>骑楼慢门</span><span>桥体长焦</span>
+          <span>夜市跟拍</span><span>口播钩子</span><span>回南天防雾</span>
+          <span>产业纪录</span><span>阴天调色</span>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <svg viewBox="0 0 48 48" aria-hidden="true" style="width:32px;height:32px;">
+            <defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a3c"/><stop offset="1" stop-color="#ffb03a"/></linearGradient></defs>
+            <rect x="3" y="10" width="42" height="28" rx="7" fill="url(#lg2)"/>
+            <rect x="8" y="15" width="20" height="18" rx="3" fill="#0e1116" opacity=".85"/>
+            <path d="M32 20l7-4v16l-7-4z" fill="#0e1116" opacity=".85"/>
+          </svg>
+          <span class="brand-text"><b>东莞不一区一区三不</b><small>DONGGUAN VIDEO COLLECTIVE</small></span>
+        </div>
+        <p>把镜头对准东莞的影像创作社区，整理拍摄地点、脚本模板、器材实测与城市纪录，供本地创作者按需取用。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#picks">拍摄地点档案</a></li>
+          <li><a href="#picks">竖屏短片</a></li>
+          <li><a href="#picks">城市纪录</a></li>
+          <li><a href="#picks">脚本模板</a></li>
+          <li><a href="#picks">器材实测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>取用指引</h4>
+        <ul>
+          <li><a href="#overview">领域概览</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">观看与上手路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#timeline">条目时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">社区评论</a></li>
+          <li><a href="#voices">创作者证言</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#updates">最新更新</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>内容数据为社区条目示例，热度、下载量与评分随更新变动；拍摄前请自行确认场地许可与安全规定。</p>
+      <p>© 2026 东莞不一区一区三不 · 影像创作社区</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 类型筛选 */
+  var bar = document.getElementById('filterBar');
+  var grid = document.getElementById('pickGrid');
+  var noRes = document.getElementById('noResult');
+  if(bar && grid){
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+    bar.addEventListener('click', function(e){
+      var btn = e.target.closest('button[data-f]');
+      if(!btn) return;
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      var f = btn.getAttribute('data-f');
+      var shown = 0;
+      cards.forEach(function(c){
+        var ok = (f === 'all') || (c.getAttribute('data-type') === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      noRes.classList.toggle('show', shown === 0);
+    });
+  }
+
+  /* 本地检索：匹配卡片标题、看点与标签 */
+  var form = document.getElementById('searchForm');
+  var q = document.getElementById('q');
+  if(form && grid){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var kw = (q.value || '').trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(c){
+        var txt = c.textContent.toLowerCase();
+        var ok = !kw || txt.indexOf(kw) > -1;
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      if(bar){
+        bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-f') === 'all'); });
+      }
+      noRes.classList.toggle('show', shown === 0);
+      if(shown === 0){
+        noRes.textContent = '未找到与「' + q.value.trim() + '」相关的条目，试试「松山湖」「口播」「夜景」「骑楼」等词。';
+      }
+      var target = document.getElementById('picks');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
